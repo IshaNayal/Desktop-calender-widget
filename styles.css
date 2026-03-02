@@ -1,0 +1,138 @@
+/* RESET */
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  width: 100vw;
+  height: 100vh;
+  overflow: hidden;
+  user-select: none;
+  -webkit-app-region: drag;
+
+  background: url("assets/p13.jpg") center / contain no-repeat;
+}
+
+/* MAIN APP */
+.app {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+/* YEAR / TITLE */
+.title {
+  position: absolute;
+  top: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  font-family: "Pixelify Sans",
+    sans-serif;
+  font-size: 3rem;
+  font-weight: 400;
+  color: #880505;
+  z-index: 20;
+}
+
+/* DATE + CALENDAR CONTAINER */
+.date-overlay {
+  position: absolute;
+  top: 20%;
+  left: 50%;
+  transform: translateX(-50%);
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+
+  z-index: 10;
+}
+
+/* DAY NUMBER */
+#day {
+  margin: 0;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 10rem;
+  font-weight: bold;
+  color: black;
+  line-height: 1;
+  text-shadow: 2px 2px 0 rgba(255, 255, 255, 0.8);
+  margin-top: 50px;
+}
+
+/* CALENDAR */
+#calander {
+  margin-top: 0.5rem;
+  /* ✅ fixed */
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* MONTH */
+#month {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 2.5rem;
+  color: black;
+  margin-top: -40px;
+}
+
+/* CALENDAR GRID */
+#calendar-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.calendar-header {
+  display: flex;
+  justify-content: space-around;
+  width: 40%;
+}
+
+.day-name {
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1.2rem;
+  color: black;
+  width: 50px;
+  text-align: center;
+}
+
+
+
+
+
+
+
+
+
+/* CLICKABLE ELEMENTS */
+button,
+input,
+textarea,
+select {
+  -webkit-app-region: no-drag;
+  cursor: pointer;
+}
+
+#quote {
+  margin-top: 1rem;
+  max-width: 280px;
+  text-align: center;
+  font-weight: bolder;
+  font-family: "Pixelify Sans", sans-serif;
+  font-size: 1.5rem;
+  color: #000000;
+  margin-top: 0px;
+  margin-left: 110px;
+  opacity: 0.85;
+  line-height: 1.4;
+  pointer-events: none;
+  /* keeps drag smooth */
+}
